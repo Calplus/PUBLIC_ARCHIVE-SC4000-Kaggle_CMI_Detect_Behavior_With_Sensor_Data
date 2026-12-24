@@ -19,7 +19,7 @@ Recognising 18 gestures, 8 of them body-focused repetitive behaviours, from wris
 
 **Course:** SC4000 Machine Learning, NTU AY26/27 S1
 
-**Code release:** The course project description tells students not to release their code publicly. For that reason this archive holds only this README and two figures from the project report. It describes the project and its results. It contains no code, notebooks, configurations or data.
+**Code release:** The course project description tells students not to release their code publicly. For that reason this archive holds only this README, two figures from the project report and a course grade image. It describes the project and its results. It contains no code, notebooks, configurations or data.
 
 Presentation Video: **(REDACTED TO PRESERVE PRIVACY DUE TO MEMBERS' NAMES/VOICES IN VIDEO FOR PUBLIC ARCHIVE PURPOSES.)**
 
@@ -33,6 +33,10 @@ Presentation Video: **(REDACTED TO PRESERVE PRIVACY DUE TO MEMBERS' NAMES/VOICES
   <img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-competition-20BEFF?logo=kaggle&logoColor=white" />
   <img alt="Completed" src="https://img.shields.io/badge/completed-Nov%202026-6e6e6e" />
   <img alt="Status" src="https://img.shields.io/badge/status-archived-lightgrey" />
+</p>
+
+<p align="center">
+  <img alt="SC4000 Machine Learning, Course Grade: A-" src="github_images/course-grade.svg" width="270" />
 </p>
 
 ## At a Glance
